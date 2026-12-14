@@ -3,3 +3,5 @@ numpy
 pandas
 scipy
 altair
+matplotlib
+plotly
